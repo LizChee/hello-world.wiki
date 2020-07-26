@@ -1,1 +1,0 @@
-[Pyscaffold Guide](https://github.com/pyscaffold/pyscaffoldext-dsproject)
